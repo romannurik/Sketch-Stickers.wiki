@@ -34,8 +34,7 @@ If you maintain a stickersheet / symbol library for your team and you'd like to 
 
 The basic format for sticker metadata is:
 
-<pre><code>
-!StickerSection @<b>&lt;Section ID&gt;</b>
+<pre><code>!StickerSection @<b>&lt;Section ID&gt;</b>
 <b>&lt;<a target="_blank" href="https://learnxinyminutes.com/docs/yaml/">YAML</a> code describing this section&gt;</b>
 
 !StickerSection @<b>&lt;Section ID&gt;</b>
