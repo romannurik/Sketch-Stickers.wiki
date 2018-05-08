@@ -1,1 +1,1 @@
-Welcome to the Sketch-Stickers wiki!
+You're probably looking for the [getting started guide for authors](https://github.com/romannurik/Sketch-Stickers/wiki/Getting-started-for-stickersheet-authors).
