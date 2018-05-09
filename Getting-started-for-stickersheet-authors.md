@@ -51,4 +51,6 @@ Here are the currently supported sticker section properties (keys):
 | `background` | string | A CSS color like `#fff`. If present, gives the entire section some extra padding, a border, and the given background color. Only works for sub-sections (e.g. `@Section.SubSection`). |
 | `backgroundEach` | string | Like `background`, but sets a background and pads stickers individually. |
 | `hideNames` | boolean | Default false. If true, hides sticker names for stickers directly in this section. |
-| `links` | array | An array of links to show below the section description, where each link is an object with a `title` and `url`. Only works for root sections (e.g. `@Section`). |
+| `links` | array | An array of links to show below the section description, where each link is an object with a 
+`title` and `url`. Only works for root sections (e.g. `@Section`). |
+| `layout` | string | An optional layout type for this section. Available options are `flow` for root sections and `row` for sub-sections. |
