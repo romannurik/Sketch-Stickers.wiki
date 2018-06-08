@@ -26,7 +26,7 @@ If you maintain a stickersheet / symbol library for your team and you'd like to 
 
    More details on the format [below](#metadata-text-layer-syntax).
 
-3. **Turn any layer into a 'sticker' by appending the section ID to the layer name**. Section IDs look like `@Section1` or `@Section1.SubSection`, and any layer can be a sticker, be it a symbol instance, or a group, or even an entire artboard.
+3. **Turn any layer into a 'sticker' by appending the section ID to the layer name**. Section IDs look like `@Section1` or `@Section1.SubSection`, and any layer can be a sticker, be it a symbol instance, or a group, or even an entire artboard. Note that section IDs can only have letters and numbers, so avoid any special characters like semicolons, spaces, ampersands, etc.
 
    For example, to turn an artboard named `Mobile form template` into a sticker in the section Page templates > Mobile with ID `@PageTemplates.Mobile`, rename the artboard to `Mobile form template @PageTemplates.Mobile`.
 
