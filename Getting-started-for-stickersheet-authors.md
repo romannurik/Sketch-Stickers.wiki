@@ -1,4 +1,4 @@
-If you maintain a stickersheet / symbol library for your team and you'd like to use the Stickers plugin, it's easy to get started. You can check out the [example](https://github.com/romannurik/Sketch-Stickers/tree/master/examples) or follow the instructions below:
+If you maintain a stickersheet / symbol library for your team and you'd like to use the Stickers plugin, it's easy to get started. You can check out the example library ([download](https://raw.githubusercontent.com/romannurik/Sketch-Stickers/master/examples/Stickers%20Example%20Library.sketch) or [add with Sketch Cloud](https://sketch.cloud/add-library/g7gJr)) or follow the instructions below:
 
 ## Instructions
 
