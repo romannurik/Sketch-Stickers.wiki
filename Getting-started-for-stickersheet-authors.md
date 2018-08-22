@@ -7,6 +7,10 @@ If you maintain a stickersheet / symbol library for your team and you'd like to 
 2. **Create text layer(s) anywhere in your library file** with content in the following format to define the sticker "sections" (categories, essentially):
 
    ```yaml
+   !StickerLibrary
+   title: My awesome library <-- optional
+   subtitle: Some subtitle <-- optional
+
    !StickerSection @Section1
    title: First section
    description: A description
@@ -53,3 +57,7 @@ Here are the currently supported sticker section properties (keys):
 | `hideNames` | boolean | Default false. If true, hides sticker names for stickers directly in this section. |
 | `links` | array | An array of links to show below the section description, where each link is an object with a `title` and `url`. Only works for root sections (e.g. `@Section`). |
 | `layout` | string | An optional layout type for this section. Available options are `flow` for root sections and `row` for sub-sections. |
+
+## Custom icons
+
+To add a custom library icon, add `@@icon` to the name of any square-size layer in your file, e.g. `My custom icon @@icon`.
